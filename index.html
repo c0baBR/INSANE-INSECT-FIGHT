@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Briga Insana de Insetos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="game">
+  <h3>INSANE INSECT FIGHT</h3>
+  <canvas id="world" width="480" height="480"></canvas>
+
+  <div id="hud">
+    <div>Pos: <span id="pos"></span></div>
+    <div>HP: <span id="hp"></span></div>
+    <div>LV: <span id="lvl"></span> | EXP: <span id="exp"></span></div>
+    <div>
+      <button id="save">Salvar</button>
+      <button id="load">Carregar</button>
+    </div>
+  </div>
+
+  <div id="log"></div>
+</div>
+
+<div id="ui">
+  <div class="panel">
+    <div id="battleText"></div>
+    <div id="battleState"></div>
+    <div id="battleOptions"></div>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
